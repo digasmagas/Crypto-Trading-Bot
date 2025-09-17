@@ -1,0 +1,49 @@
+# Trading Bot Configuration File
+
+# Enable EMA-5 Trend Filter for better buy timing
+USE_EMA_FILTER=TRUE
+
+# Manual Buy Thresholds (leave empty for auto-calculation)
+BTC_BUY_THRESHOLD=
+ETH_BUY_THRESHOLD=
+LTC_BUY_THRESHOLD=
+SOL_BUY_THRESHOLD=
+CRO_BUY_THRESHOLD=
+DOGE_BUY_THRESHOLD=
+
+# Force Buy Thresholds (uncomment and set values to force buy at specific prices)
+# Add 'D' suffix to enable force buy, remove after loop completion
+#BTC_FORCE_BUY_THRESHOL_=95000
+#ETH_FORCE_BUY_THRESHOL_=3500
+#LTC_FORCE_BUY_THRESHOL_=100
+#SOL_FORCE_BUY_THRESHOL_=180
+#CRO_FORCE_BUY_THRESHOL_=0.15
+#DOGE_FORCE_BUY_THRESHOL=0.20
+
+# Force Sell Thresholds (uncomment and set values to force sell at specific prices)
+# Add 'L' suffix to enable force sell, remove after loop completion
+#BTC_FORCE_SEL_=120000
+#ETH_FORCE_SEL_=5000
+#LTC_FORCE_SEL_=130
+#SOL_FORCE_SEL_=250
+#CRO_FORCE_SEL_=0.20
+#DOGE_FORCE_SEL_=0.30
+
+# Trading Parameters
+BUY_AMOUNT=300
+MAX_DCA_COUNT=3
+STOP_LOSS_PERCENT=0.05
+TRAILING_STOP_PERCENT=0.03
+PROFIT_TARGET_PERCENT=0.10
+AUTO_THRESHOLD_PERCENT=0.02
+
+# Trading Interval (minutes)
+TRADING_INTERVAL=5
+
+# API Settings
+API_TIMEOUT=10
+MAX_RETRIES=3
+
+# Risk Management
+MAX_PORTFOLIO_RISK=0.80
+DIVERSIFICATION_LIMIT=5

@@ -1,0 +1,35 @@
+[2025-09-17 10:39:23] No price_history.json file found, starting fresh
+[2025-09-17 10:39:23] Created fresh price history for 16 symbols
+[2025-09-17 10:39:23] Price history saved successfully
+[2025-09-17 10:39:23] Config file not found - using default settings
+[2025-09-17 10:39:23] Config file not found - using default settings
+[2025-09-17 10:39:23] Config file not found - using default settings
+[2025-09-17 10:39:23] Fetching fresh price for BTC using ticker XXBTZUSD (Attempt 1)
+[2025-09-17 10:39:23] Successfully fetched BTC price: 116794.7
+[2025-09-17 10:39:24] BTC RSI calculation skipped: only 1 prices (need 15)
+[2025-09-17 10:39:24] BTC auto-set SMART buy_threshold to $115626.75 (1.0% below current price $116794.70)
+[2025-09-17 10:39:24] Fetching fresh price for ETH using ticker XETHZUSD (Attempt 1)
+[2025-09-17 10:39:24] Successfully fetched ETH price: 4506.11
+[2025-09-17 10:39:24] ETH RSI calculation skipped: only 1 prices (need 15)
+[2025-09-17 10:39:24] ETH auto-set SMART buy_threshold to $4461.05 (1.0% below current price $4506.11)
+[2025-09-17 10:39:24] Fetching fresh price for LTC using ticker XLTCZUSD (Attempt 1)
+[2025-09-17 10:39:24] Successfully fetched LTC price: 114.94
+[2025-09-17 10:39:24] LTC RSI calculation skipped: only 1 prices (need 15)
+[2025-09-17 10:39:24] LTC auto-set SMART buy_threshold to $113.79 (1.0% below current price $114.94)
+[2025-09-17 10:39:24] Fetching fresh price for SOL using ticker SOLUSD (Attempt 1)
+[2025-09-17 10:39:25] Successfully fetched SOL price: 235.53
+[2025-09-17 10:39:25] SOL RSI calculation skipped: only 1 prices (need 15)
+[2025-09-17 10:39:25] SOL auto-set SMART buy_threshold to $233.17 (1.0% below current price $235.53)
+[2025-09-17 10:39:25] Fetching fresh price for CRO using ticker CROUSD (Attempt 1)
+[2025-09-17 10:39:25] Successfully fetched CRO price: 0.23017
+[2025-09-17 10:39:25] CRO RSI calculation skipped: only 1 prices (need 15)
+[2025-09-17 10:39:25] CRO auto-set SMART buy_threshold to $0.22787 (1.0% below current price $0.23017)
+[2025-09-17 10:39:25] Fetching fresh price for DOGE using ticker XDGUSD (Attempt 1)
+[2025-09-17 10:39:25] Successfully fetched DOGE price: 0.2677398
+[2025-09-17 10:39:26] DOGE RSI calculation skipped: only 1 prices (need 15)
+[2025-09-17 10:39:26] DOGE auto-set SMART buy_threshold to $0.26506 (1.0% below current price $0.26774)
+[2025-09-17 10:39:26] Fetching fresh price for XRP using ticker XXRPZUSD (Attempt 1)
+[2025-09-17 10:39:26] Successfully fetched XRP price: 3.01742
+[2025-09-17 10:39:26] XRP RSI calculation skipped: only 1 prices (need 15)
+[2025-09-17 10:39:26] XRP auto-set SMART buy_threshold to $2.98725 (1.0% below current price $3.01742)
+[2025-09-17 10:39:26] Fetching fresh price for LINK using ticker LINKUSD (Attempt 1)

@@ -1,0 +1,45 @@
+TRADINGBOT FALLBACK & RESTORE GUIDE
+===================================
+
+If your TradingBot setup gets deleted, follow these steps to restore everything:
+
+?? EMERGENCY RESTORE (if everything is gone):
+1. Run the emergency restore script: python emergency_restore.py
+2. This will recreate your entire TradingBot setup from scratch
+
+?? REGULAR BACKUP & RESTORE:
+1. Create backups: python backup_restore.py backup
+2. List backups: python backup_restore.py list  
+3. Restore: python backup_restore.py restore
+
+?? YOUR CURRENT SETUP (as of backup):
+- Bot Version: Advanced RSI Crossover v2.0
+- Trading Pairs: 16 cryptocurrencies
+- Features: RSI crossover, dynamic profits, EMA filter, fee-aware calculations
+- Files: TradingBot.py (2071 lines), config.txt, wallet.json, reset_wallet.py
+
+?? MANUAL RESTORE (if scripts don't work):
+1. Copy TradingBot.py (2071 lines with RSI crossover strategy)
+2. Copy config.txt (with EMA_FILTER=TRUE and other settings)
+3. Copy wallet.json (with your current holdings and thresholds)
+4. Copy reset_wallet.py (wallet reset utility)
+
+?? CONFIGURATION SUMMARY:
+- MAX_DCA_BUYS = 5
+- LAUNCH_BALANCE = 10000.0
+- TRADING_FEE_PCT = 0.0026
+- RSI_PEAK_THRESHOLD = 80
+- STOP_LOSS_PCT = 0.05
+- FIFTH_DCA_MIN_CASH_RATIO = 0.20
+
+?? TIPS:
+- Run backups regularly (weekly recommended)
+- Keep emergency_restore.py in a safe location
+- Test restore process occasionally
+- The bot will recreate missing files on startup if needed
+
+?? STARTUP AFTER RESTORE:
+1. cd TradingBot
+2. python TradingBot.py
+3. Check that all 16 trading pairs are active
+4. Verify EMA filter status in config.txt

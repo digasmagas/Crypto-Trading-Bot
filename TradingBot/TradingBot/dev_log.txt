@@ -1,0 +1,41 @@
+[2025-09-17 10:41:25] Price history loaded successfully
+[2025-09-17 10:41:25] Price history saved successfully
+[2025-09-17 10:41:25] EMA Filter setting: True
+[2025-09-17 10:41:25] Invalid force buy value: BTC_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: ETH_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: LTC_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: SOL_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: CRO_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: DOGE_BUY_THRESHOLD=
+[2025-09-17 10:41:25] EMA Filter setting: True
+[2025-09-17 10:41:25] Invalid force buy value: BTC_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: ETH_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: LTC_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: SOL_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: CRO_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Invalid force buy value: DOGE_BUY_THRESHOLD=
+[2025-09-17 10:41:25] Starting API health check
+[2025-09-17 10:41:28] API health check completed
+[2025-09-17 10:41:28] EMA Filter setting: True
+[2025-09-17 10:41:28] Invalid force buy value: BTC_BUY_THRESHOLD=
+[2025-09-17 10:41:28] Invalid force buy value: ETH_BUY_THRESHOLD=
+[2025-09-17 10:41:28] Invalid force buy value: LTC_BUY_THRESHOLD=
+[2025-09-17 10:41:28] Invalid force buy value: SOL_BUY_THRESHOLD=
+[2025-09-17 10:41:28] Invalid force buy value: CRO_BUY_THRESHOLD=
+[2025-09-17 10:41:28] Invalid force buy value: DOGE_BUY_THRESHOLD=
+[2025-09-17 10:41:28] BTC RSI calculated: 11.61
+[2025-09-17 10:41:28] ETH RSI calculated: 36.19
+[2025-09-17 10:41:29] LTC RSI calculated: 37.75
+[2025-09-17 10:41:29] SOL RSI calculated: 54.51
+[2025-09-17 10:41:29] CRO RSI calculated: 54.79
+[2025-09-17 10:41:30] DOGE RSI calculated: 65.26
+[2025-09-17 10:41:30] XRP RSI calculated: 39.29
+[2025-09-17 10:41:31] LINK RSI calculated: 36.19
+[2025-09-17 10:41:31] ADA RSI calculated: 26.37
+[2025-09-17 10:41:31] AVAX RSI calculated: 46.38
+[2025-09-17 10:41:32] DOT RSI calculated: 22.15
+[2025-09-17 10:41:32] ATOM RSI calculated: 27.19
+[2025-09-17 10:41:32] ARB RSI calculated: 11.94
+[2025-09-17 10:41:33] OP RSI calculated: 3.41
+[2025-09-17 10:41:33] SUI RSI calculated: 39.4
+[2025-09-17 10:41:33] TON RSI calculated: 48.72

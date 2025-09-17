@@ -1,0 +1,21 @@
+{
+  "timestamp": "20250826_200112",
+  "files": [
+    "TradingBot.py",
+    "config.txt",
+    "wallet.json",
+    "reset_wallet.py",
+    "price_history.json"
+  ],
+  "creation_date": "2025-08-26T20:01:12.320867",
+  "bot_version": "Advanced RSI Crossover v2.0",
+  "trading_pairs": 16,
+  "features": [
+    "RSI Crossover Strategy",
+    "Dynamic Profit Targets",
+    "EMA-5 Trend Filter",
+    "Fee-Aware Calculations",
+    "Conservative Position Sizing",
+    "5th DCA Cash Protection"
+  ]
+}
